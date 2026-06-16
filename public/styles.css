@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f3f3;
+  color: #222;
+}
+
+header {
+  background: #2f3a46;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0 0 5px 0;
+}
+
+header p {
+  margin: 0;
+}
+
+nav {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav a,
+nav button,
+button,
+.button {
+  border: 1px solid #999;
+  background: #fff;
+  color: #222;
+  padding: 8px 12px;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button[type='submit'],
+.primary {
+  background: #2f3a46;
+  color: white;
+  border-color: #2f3a46;
+}
+
+.danger {
+  background: #b3261e;
+  color: white;
+  border-color: #b3261e;
+}
+
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.box {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+#taskForm {
+  grid-template-columns: 1fr 1fr 160px auto auto;
+}
+
+.item {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fafafa;
+  border-radius: 4px;
+}
+
+.item h3,
+.item h4 {
+  margin: 0 0 5px 0;
+}
+
+.item p {
+  margin: 0 0 8px 0;
+}
+
+.item-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-block;
+  border: 1px solid #aaa;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-bottom: 8px;
+  background: white;
+}
+
+#message {
+  margin-bottom: 12px;
+}
+
+.message {
+  padding: 10px;
+  border-radius: 4px;
+  background: #e7f3e7;
+  border: 1px solid #9ac99a;
+}
+
+.message.error {
+  background: #fde7e7;
+  border-color: #d99;
+}
+
+.empty {
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 750px) {
+  .two-columns,
+  .form-row,
+  #taskForm {
+    grid-template-columns: 1fr;
+  }
+}

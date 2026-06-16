@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Task App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Project Task App</h1>
+      <p>Simple UI untuk coba API NestJS</p>
+    </header>
+
+    <nav>
+      <a href="#/login">Login/Register</a>
+      <a href="#/projects">Projects</a>
+      <a href="#/tasks">All Tasks</a>
+      <button id="logoutBtn" type="button">Logout</button>
+    </nav>
+
+    <main>
+      <div id="message"></div>
+      <section id="view"></section>
+    </main>
+
+    <template id="loginPage">
+      <div class="two-columns">
+        <form id="loginForm" class="box">
+          <h2>Login</h2>
+          <label>Email</label>
+          <input name="email" type="email" placeholder="user@example.com" required />
+          <label>Password</label>
+          <input name="password" type="password" placeholder="secret123" required />
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="box">
+          <h2>Register</h2>
+          <label>Name</label>
+          <input name="name" type="text" placeholder="User" required />
+          <label>Email</label>
+          <input name="email" type="email" placeholder="user@example.com" required />
+          <label>Password</label>
+          <input name="password" type="password" placeholder="secret123" required />
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </template>
+
+    <template id="projectsPage">
+      <div class="box">
+        <h2>Projects</h2>
+        <form id="projectForm" class="form-row">
+          <input type="hidden" name="id" />
+          <input name="name" placeholder="Project name" required />
+          <input name="description" placeholder="Description" />
+          <button type="submit">Save</button>
+          <button type="button" id="cancelProjectBtn">Cancel</button>
+        </form>
+        <div id="projectList"></div>
+      </div>
+    </template>
+
+    <template id="projectDetailPage">
+      <div class="box">
+        <p><a href="#/projects">Back to projects</a></p>
+        <h2 id="projectTitle">Project</h2>
+        <p id="projectDescription"></p>
+      </div>
+
+      <div class="box">
+        <h3>Tasks</h3>
+        <form id="taskForm" class="form-row">
+          <input type="hidden" name="id" />
+          <input type="hidden" name="projectId" />
+          <input name="title" placeholder="Task title" required />
+          <input name="description" placeholder="Description" />
+          <select name="status">
+            <option value="TODO">TODO</option>
+            <option value="IN_PROGRESS">IN_PROGRESS</option>
+            <option value="DONE">DONE</option>
+          </select>
+          <button type="submit">Save</button>
+          <button type="button" id="cancelTaskBtn">Cancel</button>
+        </form>
+        <div id="taskList"></div>
+      </div>
+    </template>
+
+    <template id="tasksPage">
+      <div class="box">
+        <h2>All Tasks</h2>
+        <div id="allTaskList"></div>
+      </div>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
